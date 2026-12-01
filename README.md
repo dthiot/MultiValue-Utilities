@@ -10,5 +10,6 @@ The routines are as follows:
 - Test_StandardDate.bas - Test routine that calls StandardDate using different options and displaying the returned data.
 - SENDMAIL.bas - Subroutine for sending emails via BLAT from BASIC code.  This version is for jBASE so you will need to modify the way that the O/S command is executed for your flavor of MultiValue.  Also, you will need to configure BLAT for default settings for mail server and other defaults.
 - export_from_d3.bas - D3 program to export files to a O/S file.
+- BLOCK-PRINT.bas - BASIC program to replicate the old BLOCK-PRINT on early versions of PICK.  It can print to the screen or by adding (P at the end will send the output to a printer.
 
 There are more utilities to come.
